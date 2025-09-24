@@ -1,0 +1,11 @@
+streamlit
+requests
+PyPDF2
+pdfplumber
+typing-extensions
+python-dateutil
+regex
+pdf2image
+Pillow
+pytesseract
+opencv-python-headless==4.10.0.84
