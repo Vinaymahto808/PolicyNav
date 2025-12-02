@@ -1,5 +1,5 @@
 import streamlit as st
-from backend import pii_detector
+
 from backend.ollama_chatbot import OllamaPDFChatbot, RateLimiter
 from backend.ocr import extract_text_from_scanned_pdf, preprocess_image
 from backend.session_manager import SessionManager
